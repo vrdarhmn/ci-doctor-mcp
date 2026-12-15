@@ -1,0 +1,17 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run actionlint
+2026-11-03T09:14:02.4130000Z actionlint
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z .github/workflows/ci.yml:12:9: property "node" is not defined in object type {} [expression]
+2026-11-03T09:14:02.5610000Z    |
+2026-11-03T09:14:02.5980000Z 12 |         node-version: ${{ matrix.node }}
+2026-11-03T09:14:02.6350000Z    |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2026-11-03T09:14:02.6720000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:02.7090000Z Post job cleanup.
+2026-11-03T09:14:02.7460000Z Cleaning up orphan processes

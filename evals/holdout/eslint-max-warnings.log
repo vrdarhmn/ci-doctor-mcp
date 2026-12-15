@@ -1,0 +1,30 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z Operating System
+2026-11-03T09:14:02.2650000Z   Ubuntu
+2026-11-03T09:14:02.3020000Z   24.04.1
+2026-11-03T09:14:02.3390000Z   LTS
+2026-11-03T09:14:02.3760000Z ##[endgroup]
+2026-11-03T09:14:02.4130000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.4500000Z with:
+2026-11-03T09:14:02.4870000Z   repository: acme/shop-api
+2026-11-03T09:14:02.5240000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.5610000Z ##[endgroup]
+2026-11-03T09:14:02.5980000Z ##[group]Run actions/setup-node@v4
+2026-11-03T09:14:02.6350000Z with:
+2026-11-03T09:14:02.6720000Z   node-version: 22
+2026-11-03T09:14:02.7090000Z Found in cache @ /opt/hostedtoolcache/node/22.11.0/x64
+2026-11-03T09:14:02.7460000Z ##[endgroup]
+2026-11-03T09:14:02.7830000Z ##[group]Run npx eslint . --max-warnings 0
+2026-11-03T09:14:02.8200000Z npx eslint . --max-warnings 0
+2026-11-03T09:14:02.8570000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.8940000Z ##[endgroup]
+2026-11-03T09:14:02.9310000Z /home/runner/work/shop-web/shop-web/src/cart.ts
+2026-11-03T09:14:02.9680000Z   9:3  warning  Unexpected console statement  no-console
+2026-11-03T09:14:03.0050000Z 
+2026-11-03T09:14:03.0420000Z ✖ 1 problem (0 errors, 1 warning)
+2026-11-03T09:14:03.0790000Z 
+2026-11-03T09:14:03.1160000Z ESLint found too many warnings (maximum: 0).
+2026-11-03T09:14:03.1530000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:03.1900000Z Post job cleanup.
+2026-11-03T09:14:03.2270000Z Cleaning up orphan processes

@@ -1,0 +1,19 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run composer install --no-interaction
+2026-11-03T09:14:02.4130000Z composer install --no-interaction
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z Loading composer repositories with package information
+2026-11-03T09:14:02.5610000Z Updating dependencies
+2026-11-03T09:14:02.5980000Z Your requirements could not be resolved to an installable set of packages.
+2026-11-03T09:14:02.6350000Z 
+2026-11-03T09:14:02.6720000Z   Problem 1
+2026-11-03T09:14:02.7090000Z     - Root composer.json requires laravel/framework ^13.0, found laravel/framework[v11.0.0, ..., v12.9.1] but it does not match the constraint.
+2026-11-03T09:14:02.7460000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:02.7830000Z Post job cleanup.
+2026-11-03T09:14:02.8200000Z Cleaning up orphan processes

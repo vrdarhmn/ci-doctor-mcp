@@ -1,0 +1,15 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run actions/github-script@v7
+2026-11-03T09:14:02.4130000Z actions/github-script@v7
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z RequestError [HttpError]: Resource not accessible by integration
+2026-11-03T09:14:02.5610000Z     at /home/runner/work/_actions/actions/github-script/v7/dist/index.js:9537:21
+2026-11-03T09:14:02.5980000Z ##[error]Unhandled error: HttpError: Resource not accessible by integration
+2026-11-03T09:14:02.6350000Z Post job cleanup.
+2026-11-03T09:14:02.6720000Z Cleaning up orphan processes

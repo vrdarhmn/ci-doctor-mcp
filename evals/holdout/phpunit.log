@@ -1,0 +1,26 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run vendor/bin/phpunit
+2026-11-03T09:14:02.4130000Z vendor/bin/phpunit
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z PHPUnit 11.4.3 by Sebastian Bergmann and contributors.
+2026-11-03T09:14:02.5610000Z 
+2026-11-03T09:14:02.5980000Z ..F.......                                                        10 / 10 (100%)
+2026-11-03T09:14:02.6350000Z 
+2026-11-03T09:14:02.6720000Z There was 1 failure:
+2026-11-03T09:14:02.7090000Z 
+2026-11-03T09:14:02.7460000Z 1) Tests\CartTest::testAppliesDiscount
+2026-11-03T09:14:02.7830000Z Failed asserting that 2400 matches expected 2160.
+2026-11-03T09:14:02.8200000Z 
+2026-11-03T09:14:02.8570000Z /home/runner/work/shop/shop/tests/CartTest.php:21
+2026-11-03T09:14:02.8940000Z 
+2026-11-03T09:14:02.9310000Z FAILURES!
+2026-11-03T09:14:02.9680000Z Tests: 10, Assertions: 24, Failures: 1.
+2026-11-03T09:14:03.0050000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:03.0420000Z Post job cleanup.
+2026-11-03T09:14:03.0790000Z Cleaning up orphan processes

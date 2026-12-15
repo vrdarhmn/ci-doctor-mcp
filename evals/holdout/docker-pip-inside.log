@@ -1,0 +1,20 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run docker build .
+2026-11-03T09:14:02.4130000Z docker build .
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z #9 [4/6] RUN pip install -r requirements.txt
+2026-11-03T09:14:02.5610000Z #9 1.204 Collecting fastapi==0.999.0
+2026-11-03T09:14:02.5980000Z #9 2.310 ERROR: Could not find a version that satisfies the requirement fastapi==0.999.0 (from versions: 0.115.4, 0.115.5)
+2026-11-03T09:14:02.6350000Z #9 2.311 ERROR: No matching distribution found for fastapi==0.999.0
+2026-11-03T09:14:02.6720000Z #9 ERROR: process "/bin/sh -c pip install -r requirements.txt" did not complete successfully: exit code: 1
+2026-11-03T09:14:02.7090000Z ------
+2026-11-03T09:14:02.7460000Z ERROR: failed to solve: process "/bin/sh -c pip install -r requirements.txt" did not complete successfully: exit code: 1
+2026-11-03T09:14:02.7830000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:02.8200000Z Post job cleanup.
+2026-11-03T09:14:02.8570000Z Cleaning up orphan processes

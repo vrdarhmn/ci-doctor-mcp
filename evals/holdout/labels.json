@@ -1,0 +1,184 @@
+{
+  "pytest-xdist": {
+    "category": "test_failure",
+    "tool": "pytest",
+    "failingTests": [
+      "tests/test_cart.py::test_total_with_discount"
+    ],
+    "mustContain": "test_total_with_discount"
+  },
+  "jest-summary-section": {
+    "category": "test_failure",
+    "tool": "jest",
+    "failingTests": [
+      "Orders API › refunds a paid order"
+    ],
+    "mustContain": "Orders API › refunds a paid order"
+  },
+  "node-test-runner": {
+    "category": "test_failure",
+    "tool": "node:test",
+    "failingTests": [
+      "applies discount"
+    ],
+    "mustContain": "applies discount"
+  },
+  "mocha": {
+    "category": "test_failure",
+    "tool": "mocha",
+    "failingTests": [
+      "Cart applies discount"
+    ],
+    "mustContain": "1 failing"
+  },
+  "playwright": {
+    "category": "test_failure",
+    "tool": "playwright",
+    "failingTests": [
+      "[chromium] › tests/checkout.spec.ts:12:5 › checkout › pays with card"
+    ],
+    "mustContain": "pays with card"
+  },
+  "phpunit": {
+    "category": "test_failure",
+    "tool": "phpunit",
+    "failingTests": [
+      "Tests\\CartTest::testAppliesDiscount"
+    ],
+    "mustContain": "testAppliesDiscount"
+  },
+  "turbo-prefixed-tsc": {
+    "category": "type_error",
+    "tool": "tsc",
+    "failingTests": [],
+    "mustContain": "TS2322"
+  },
+  "eslint-max-warnings": {
+    "category": "lint",
+    "tool": "eslint",
+    "failingTests": [],
+    "mustContain": "too many warnings"
+  },
+  "pre-commit-ruff": {
+    "category": "lint",
+    "tool": "ruff",
+    "failingTests": [],
+    "mustContain": "F401"
+  },
+  "pnpm-frozen-lockfile": {
+    "category": "dependency_install",
+    "tool": "pnpm",
+    "failingTests": [],
+    "mustContain": "ERR_PNPM_OUTDATED_LOCKFILE"
+  },
+  "yarn-berry-immutable": {
+    "category": "dependency_install",
+    "tool": "yarn",
+    "failingTests": [],
+    "mustContain": "YN0028"
+  },
+  "uv-no-solution": {
+    "category": "dependency_install",
+    "tool": "uv",
+    "failingTests": [],
+    "mustContain": "No solution found"
+  },
+  "go-mod-unknown-revision": {
+    "category": "dependency_install",
+    "tool": "go mod",
+    "failingTests": [],
+    "mustContain": "unknown revision"
+  },
+  "docker-pip-inside": {
+    "category": "dependency_install",
+    "tool": "pip",
+    "failingTests": [],
+    "mustContain": "Could not find a version"
+  },
+  "kotlin-compile": {
+    "category": "build_error",
+    "tool": "kotlinc",
+    "failingTests": [],
+    "mustContain": "Type mismatch"
+  },
+  "swift-build": {
+    "category": "build_error",
+    "tool": "swift",
+    "failingTests": [],
+    "mustContain": "cannot convert value"
+  },
+  "next-type-error": {
+    "category": "type_error",
+    "tool": "next build",
+    "failingTests": [],
+    "mustContain": "Type error"
+  },
+  "github-script-permission": {
+    "category": "unknown",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "Resource not accessible"
+  },
+  "pip-read-timeout": {
+    "category": "infrastructure",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "Read timed out",
+    "possiblyFlaky": true
+  },
+  "docker-hub-rate-limit": {
+    "category": "infrastructure",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "toomanyrequests",
+    "possiblyFlaky": true
+  },
+  "go-test-timeout-panic": {
+    "category": "test_failure",
+    "tool": "go test",
+    "failingTests": [
+      "TestSync"
+    ],
+    "mustContain": "test timed out",
+    "possiblyFlaky": true
+  },
+  "pytest-timeout": {
+    "category": "test_failure",
+    "tool": "pytest",
+    "failingTests": [
+      "tests/test_sync.py::test_long_poll"
+    ],
+    "mustContain": "test_long_poll",
+    "possiblyFlaky": true
+  },
+  "dotnet-build-error": {
+    "category": "build_error",
+    "tool": "dotnet build",
+    "failingTests": [],
+    "mustContain": "CS0029"
+  },
+  "python-traceback-script": {
+    "category": "unknown",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "KeyError: 'PAYMENTS_KEY'"
+  },
+  "actionlint": {
+    "category": "lint",
+    "tool": "actionlint",
+    "failingTests": [],
+    "mustContain": "is not defined"
+  },
+  "composer-unresolvable": {
+    "category": "dependency_install",
+    "tool": "composer",
+    "failingTests": [],
+    "mustContain": "could not be resolved"
+  },
+  "terraform-plan": {
+    "category": "build_error",
+    "tool": "terraform",
+    "failingTests": [],
+    "mustContain": "Reference to undeclared resource"
+  }
+}
