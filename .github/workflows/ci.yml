@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Checks (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run typecheck
+      - run: npm run test:coverage
+      - name: Eval gate (labelled practice logs)
+        run: npm run eval -- --set cases --gate 0.9
+      - name: Eval report (held-out logs)
+        run: |
+          npm run eval -- --set holdout
+          npm run eval -- --set holdout2
+
+  # The test runner needs Node 22, but the server itself supports Node 20.19+.
+  runtime-node20:
+    name: Runtime (Node 20)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: node dist/cli.js --version
+      - run: node dist/cli.js diagnose-log evals/cases/pytest-assertion.log
+      - run: npm run eval -- --set cases --gate 0.9
