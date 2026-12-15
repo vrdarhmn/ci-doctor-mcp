@@ -1,0 +1,30 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run mvn -B verify
+2026-11-03T09:14:02.4130000Z mvn -B verify
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z [INFO] -------------------------------------------------------
+2026-11-03T09:14:02.5610000Z [INFO]  T E S T S
+2026-11-03T09:14:02.5980000Z [INFO] -------------------------------------------------------
+2026-11-03T09:14:02.6350000Z [INFO] Running com.acme.shop.CartTest
+2026-11-03T09:14:02.6720000Z [ERROR] Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.052 s <<< FAILURE! -- in com.acme.shop.CartTest
+2026-11-03T09:14:02.7090000Z [ERROR] com.acme.shop.CartTest.appliesDiscount -- Time elapsed: 0.011 s <<< FAILURE!
+2026-11-03T09:14:02.7460000Z org.opentest4j.AssertionFailedError: expected: <2160> but was: <2400>
+2026-11-03T09:14:02.7830000Z 	at com.acme.shop.CartTest.appliesDiscount(CartTest.java:21)
+2026-11-03T09:14:02.8200000Z [INFO] 
+2026-11-03T09:14:02.8570000Z [INFO] Results:
+2026-11-03T09:14:02.8940000Z [INFO] 
+2026-11-03T09:14:02.9310000Z [ERROR] Failures: 
+2026-11-03T09:14:02.9680000Z [ERROR]   CartTest.appliesDiscount:21 expected: <2160> but was: <2400>
+2026-11-03T09:14:03.0050000Z [INFO] 
+2026-11-03T09:14:03.0420000Z [ERROR] Tests run: 12, Failures: 1, Errors: 0, Skipped: 0
+2026-11-03T09:14:03.0790000Z [INFO] BUILD FAILURE
+2026-11-03T09:14:03.1160000Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project shop: There are test failures.
+2026-11-03T09:14:03.1530000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:03.1900000Z Post job cleanup.
+2026-11-03T09:14:03.2270000Z Cleaning up orphan processes

@@ -1,0 +1,24 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run dotnet test --no-build
+2026-11-03T09:14:02.4130000Z dotnet test --no-build
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z Test run for /home/runner/work/shop/shop/tests/bin/Debug/net8.0/Shop.Tests.dll (.NETCoreApp,Version=v8.0)
+2026-11-03T09:14:02.5610000Z Starting test execution, please wait...
+2026-11-03T09:14:02.5980000Z   Failed Shop.Tests.CartTests.AppliesDiscount [12 ms]
+2026-11-03T09:14:02.6350000Z   Error Message:
+2026-11-03T09:14:02.6720000Z    Assert.Equal() Failure: Values differ
+2026-11-03T09:14:02.7090000Z Expected: 2160
+2026-11-03T09:14:02.7460000Z Actual:   2400
+2026-11-03T09:14:02.7830000Z   Stack Trace:
+2026-11-03T09:14:02.8200000Z      at Shop.Tests.CartTests.AppliesDiscount() in /home/runner/work/shop/shop/tests/CartTests.cs:line 21
+2026-11-03T09:14:02.8570000Z 
+2026-11-03T09:14:02.8940000Z Failed!  - Failed:     1, Passed:    11, Skipped:     0, Total:    12, Duration: 45 ms - Shop.Tests.dll (net8.0)
+2026-11-03T09:14:02.9310000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:02.9680000Z Post job cleanup.
+2026-11-03T09:14:03.0050000Z Cleaning up orphan processes

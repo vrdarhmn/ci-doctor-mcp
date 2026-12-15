@@ -1,0 +1,20 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run mvn -B package
+2026-11-03T09:14:02.4130000Z mvn -B package
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z [INFO] --- compiler:3.13.0:compile (default-compile) @ shop ---
+2026-11-03T09:14:02.5610000Z [ERROR] COMPILATION ERROR : 
+2026-11-03T09:14:02.5980000Z [INFO] -------------------------------------------------------------
+2026-11-03T09:14:02.6350000Z [ERROR] /home/runner/work/shop/shop/src/main/java/com/acme/shop/Cart.java:[42,20] incompatible types: possible lossy conversion from long to int
+2026-11-03T09:14:02.6720000Z [INFO] 1 error
+2026-11-03T09:14:02.7090000Z [INFO] BUILD FAILURE
+2026-11-03T09:14:02.7460000Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project shop: Compilation failure
+2026-11-03T09:14:02.7830000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:02.8200000Z Post job cleanup.
+2026-11-03T09:14:02.8570000Z Cleaning up orphan processes

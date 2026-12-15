@@ -1,0 +1,36 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run cargo test
+2026-11-03T09:14:02.4130000Z cargo test
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z    Compiling shop v0.3.0 (/home/runner/work/shop/shop)
+2026-11-03T09:14:02.5610000Z     Finished `test` profile [unoptimized + debuginfo] target(s) in 8.42s
+2026-11-03T09:14:02.5980000Z      Running unittests src/lib.rs (target/debug/deps/shop-3f1c)
+2026-11-03T09:14:02.6350000Z 
+2026-11-03T09:14:02.6720000Z running 3 tests
+2026-11-03T09:14:02.7090000Z test cart::tests::adds_items ... ok
+2026-11-03T09:14:02.7460000Z test cart::tests::applies_discount ... FAILED
+2026-11-03T09:14:02.7830000Z test cart::tests::empty_total ... ok
+2026-11-03T09:14:02.8200000Z 
+2026-11-03T09:14:02.8570000Z failures:
+2026-11-03T09:14:02.8940000Z 
+2026-11-03T09:14:02.9310000Z ---- cart::tests::applies_discount stdout ----
+2026-11-03T09:14:02.9680000Z thread 'cart::tests::applies_discount' panicked at src/cart.rs:58:9:
+2026-11-03T09:14:03.0050000Z assertion `left == right` failed
+2026-11-03T09:14:03.0420000Z   left: 2400
+2026-11-03T09:14:03.0790000Z  right: 2160
+2026-11-03T09:14:03.1160000Z 
+2026-11-03T09:14:03.1530000Z failures:
+2026-11-03T09:14:03.1900000Z     cart::tests::applies_discount
+2026-11-03T09:14:03.2270000Z 
+2026-11-03T09:14:03.2640000Z test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+2026-11-03T09:14:03.3010000Z 
+2026-11-03T09:14:03.3380000Z error: test failed, to rerun pass `--lib`
+2026-11-03T09:14:03.3750000Z ##[error]Process completed with exit code 101.
+2026-11-03T09:14:03.4120000Z Post job cleanup.
+2026-11-03T09:14:03.4490000Z Cleaning up orphan processes

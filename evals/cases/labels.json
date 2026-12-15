@@ -1,0 +1,264 @@
+{
+  "pytest-assertion": {
+    "category": "test_failure",
+    "tool": "pytest",
+    "failingTests": [
+      "tests/test_cart.py::test_total_with_discount"
+    ],
+    "mustContain": "assert 2400 == 2160"
+  },
+  "pytest-multi-and-collection-error": {
+    "category": "test_failure",
+    "tool": "pytest",
+    "failingTests": [
+      "tests/test_orders.py::test_order_status[shipped-True]",
+      "tests/test_orders.py::test_order_status[pending-False]",
+      "tests/test_refunds.py"
+    ],
+    "mustContain": "ERROR tests/test_refunds.py"
+  },
+  "jest": {
+    "category": "test_failure",
+    "tool": "jest",
+    "failingTests": [
+      "Cart › applies discount",
+      "Cart › rejects negative quantity"
+    ],
+    "mustContain": "Cart › applies discount"
+  },
+  "vitest": {
+    "category": "test_failure",
+    "tool": "vitest",
+    "failingTests": [
+      "src/cart.test.ts > Cart > applies discount"
+    ],
+    "mustContain": "FAIL  src/cart.test.ts > Cart > applies discount"
+  },
+  "go-test-subtests": {
+    "category": "test_failure",
+    "tool": "go test",
+    "failingTests": [
+      "TestParseConfig/empty_file",
+      "TestParseConfig/missing_port"
+    ],
+    "mustContain": "--- FAIL: TestParseConfig/empty_file"
+  },
+  "cargo-test": {
+    "category": "test_failure",
+    "tool": "cargo test",
+    "failingTests": [
+      "cart::tests::applies_discount"
+    ],
+    "mustContain": "test cart::tests::applies_discount ... FAILED"
+  },
+  "gradle-test": {
+    "category": "test_failure",
+    "tool": "gradle",
+    "failingTests": [
+      "CartTest > appliesDiscount()",
+      "OrderTest > cancelsPaidOrder()"
+    ],
+    "mustContain": "CartTest > appliesDiscount() FAILED"
+  },
+  "maven-surefire": {
+    "category": "test_failure",
+    "tool": "maven",
+    "failingTests": [
+      "com.acme.shop.CartTest#appliesDiscount"
+    ],
+    "mustContain": "CartTest.appliesDiscount -- Time elapsed"
+  },
+  "dotnet-test": {
+    "category": "test_failure",
+    "tool": "dotnet test",
+    "failingTests": [
+      "Shop.Tests.CartTests.AppliesDiscount"
+    ],
+    "mustContain": "Failed Shop.Tests.CartTests.AppliesDiscount"
+  },
+  "rspec": {
+    "category": "test_failure",
+    "tool": "rspec",
+    "failingTests": [
+      "./spec/cart_spec.rb:18"
+    ],
+    "mustContain": "rspec ./spec/cart_spec.rb:18"
+  },
+  "tsc-plain": {
+    "category": "type_error",
+    "tool": "tsc",
+    "failingTests": [],
+    "mustContain": "TS2322"
+  },
+  "tsc-pretty": {
+    "category": "type_error",
+    "tool": "tsc",
+    "failingTests": [],
+    "mustContain": "TS2322"
+  },
+  "mypy": {
+    "category": "type_error",
+    "tool": "mypy",
+    "failingTests": [],
+    "mustContain": "src/shop/cart.py:42: error"
+  },
+  "pyright": {
+    "category": "type_error",
+    "tool": "pyright",
+    "failingTests": [],
+    "mustContain": "cart.py:42:18 - error"
+  },
+  "eslint": {
+    "category": "lint",
+    "tool": "eslint",
+    "failingTests": [],
+    "mustContain": "no-unused-vars"
+  },
+  "ruff-concise": {
+    "category": "lint",
+    "tool": "ruff",
+    "failingTests": [],
+    "mustContain": "F401"
+  },
+  "ruff-full": {
+    "category": "lint",
+    "tool": "ruff",
+    "failingTests": [],
+    "mustContain": "src/shop/cart.py:3:8"
+  },
+  "prettier-check": {
+    "category": "lint",
+    "tool": "prettier",
+    "failingTests": [],
+    "mustContain": "[warn] src/cart.ts"
+  },
+  "black-check": {
+    "category": "lint",
+    "tool": "black",
+    "failingTests": [],
+    "mustContain": "would reformat"
+  },
+  "golangci-lint": {
+    "category": "lint",
+    "tool": "golangci-lint",
+    "failingTests": [],
+    "mustContain": "ineffassign"
+  },
+  "npm-eresolve": {
+    "category": "dependency_install",
+    "tool": "npm",
+    "failingTests": [],
+    "mustContain": "npm error code ERESOLVE"
+  },
+  "npm-ci-out-of-sync": {
+    "category": "dependency_install",
+    "tool": "npm",
+    "failingTests": [],
+    "mustContain": "can only install packages"
+  },
+  "pip-no-version": {
+    "category": "dependency_install",
+    "tool": "pip",
+    "failingTests": [],
+    "mustContain": "Could not find a version"
+  },
+  "poetry-solve": {
+    "category": "dependency_install",
+    "tool": "poetry",
+    "failingTests": [],
+    "mustContain": "version solving failed"
+  },
+  "docker-copy-missing": {
+    "category": "build_error",
+    "tool": "docker",
+    "failingTests": [],
+    "mustContain": "ERROR: failed to solve"
+  },
+  "rustc-build": {
+    "category": "build_error",
+    "tool": "cargo",
+    "failingTests": [],
+    "mustContain": "error[E0308]: mismatched types"
+  },
+  "go-build": {
+    "category": "build_error",
+    "tool": "go build",
+    "failingTests": [],
+    "mustContain": "undefined: applyDiscount"
+  },
+  "vite-build": {
+    "category": "build_error",
+    "tool": "vite",
+    "failingTests": [],
+    "mustContain": "Rollup failed to resolve import"
+  },
+  "maven-compile": {
+    "category": "build_error",
+    "tool": "javac",
+    "failingTests": [],
+    "mustContain": "Cart.java:[42,20]"
+  },
+  "gcc": {
+    "category": "build_error",
+    "tool": "gcc/clang",
+    "failingTests": [],
+    "mustContain": "implicit declaration"
+  },
+  "job-timeout": {
+    "category": "timeout",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "exceeded the maximum execution time"
+  },
+  "step-timeout": {
+    "category": "timeout",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "has timed out after 10 minutes"
+  },
+  "node-oom": {
+    "category": "out_of_memory",
+    "tool": "node",
+    "failingTests": [],
+    "mustContain": "JavaScript heap out of memory"
+  },
+  "killed-137": {
+    "category": "out_of_memory",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "Killed"
+  },
+  "npm-econnreset": {
+    "category": "infrastructure",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "ECONNRESET"
+  },
+  "runner-shutdown": {
+    "category": "infrastructure",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "shutdown signal"
+  },
+  "cancelled": {
+    "category": "cancelled",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "The operation was canceled."
+  },
+  "unknown-script": {
+    "category": "unknown",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "STAGING_URL is not set"
+  },
+  "pytest-network-flaky": {
+    "category": "test_failure",
+    "tool": "pytest",
+    "failingTests": [
+      "tests/test_payments.py::test_refund_calls_gateway"
+    ],
+    "mustContain": "test_refund_calls_gateway",
+    "possiblyFlaky": true
+  }
+}

@@ -1,0 +1,35 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z Operating System
+2026-11-03T09:14:02.2650000Z   Ubuntu
+2026-11-03T09:14:02.3020000Z   24.04.1
+2026-11-03T09:14:02.3390000Z   LTS
+2026-11-03T09:14:02.3760000Z ##[endgroup]
+2026-11-03T09:14:02.4130000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.4500000Z with:
+2026-11-03T09:14:02.4870000Z   repository: acme/shop-api
+2026-11-03T09:14:02.5240000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.5610000Z ##[endgroup]
+2026-11-03T09:14:02.5980000Z ##[group]Run actions/setup-node@v4
+2026-11-03T09:14:02.6350000Z with:
+2026-11-03T09:14:02.6720000Z   node-version: 22
+2026-11-03T09:14:02.7090000Z Found in cache @ /opt/hostedtoolcache/node/22.11.0/x64
+2026-11-03T09:14:02.7460000Z ##[endgroup]
+2026-11-03T09:14:02.7830000Z ##[group]Run npm run build
+2026-11-03T09:14:02.8200000Z npm run build
+2026-11-03T09:14:02.8570000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.8940000Z ##[endgroup]
+2026-11-03T09:14:02.9310000Z > shop-web@1.4.0 build
+2026-11-03T09:14:02.9680000Z > next build
+2026-11-03T09:14:03.0050000Z 
+2026-11-03T09:14:03.0420000Z    Creating an optimized production build ...
+2026-11-03T09:14:03.0790000Z 
+2026-11-03T09:14:03.1160000Z <--- Last few GCs --->
+2026-11-03T09:14:03.1530000Z 
+2026-11-03T09:14:03.1900000Z [2213:0x6a3c000]    91232 ms: Mark-Compact 2041.1 (2083.4) -> 2039.8 (2084.2) MB, 1621.3 / 0.0 ms  (average mu = 0.112, current mu = 0.015) allocation failure
+2026-11-03T09:14:03.2270000Z 
+2026-11-03T09:14:03.2640000Z FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+2026-11-03T09:14:03.3010000Z ----- Native stack trace -----
+2026-11-03T09:14:03.3380000Z ##[error]Process completed with exit code 134.
+2026-11-03T09:14:03.3750000Z Post job cleanup.
+2026-11-03T09:14:03.4120000Z Cleaning up orphan processes
