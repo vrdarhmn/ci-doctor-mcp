@@ -1,0 +1,17 @@
+Eval set "holdout": 27 job logs
+  category accuracy   66.7%
+  tool accuracy       66.7%
+  test precision      100.0%
+  test recall         37.5%
+  key-line hit rate   66.7%
+  flaky flag accuracy 75.0% (4 labelled)
+  miss: actionlint: got unknown/null tests=[]; want lint/actionlint (key line missing)
+  miss: composer-unresolvable: got unknown/null tests=[]; want dependency_install/composer (key line missing)
+  miss: go-test-timeout-panic: got unknown/null tests=[]; want test_failure/go test (key line missing)
+  miss: mocha: got unknown/null tests=[]; want test_failure/mocha (key line missing)
+  miss: next-type-error: got build_error/webpack tests=[]; want type_error/next build (key line missing)
+  miss: node-test-runner: got unknown/null tests=[]; want test_failure/node:test (key line missing)
+  miss: phpunit: got unknown/null tests=[]; want test_failure/phpunit (key line missing)
+  miss: playwright: got unknown/null tests=[]; want test_failure/playwright (key line missing)
+  miss: python-traceback-script: got unknown/null tests=[]; want unknown/null (key line missing)
+  miss: swift-build: got unknown/null tests=[]; want build_error/swift

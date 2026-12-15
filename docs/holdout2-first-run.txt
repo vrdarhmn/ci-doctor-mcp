@@ -1,0 +1,12 @@
+Eval set "holdout2": 12 job logs
+  category accuracy   75.0%
+  tool accuracy       75.0%
+  test precision      100.0%
+  test recall         100.0%
+  key-line hit rate   91.7%
+  flaky flag accuracy 0.0% (1 labelled)
+  miss: go-vet: got build_error/go build tests=[]; want lint/go vet
+  miss: pytest-error-in-fixture: got test_failure/pytest tests=["tests/test_db.py::test_migrate"]; want test_failure/pytest
+  miss: rspec-pending-and-failure: got test_failure/rspec tests=["./spec/models/order_spec.rb:14"]; want test_failure/rspec (key line missing)
+  miss: shellcheck: got unknown/null tests=[]; want lint/shellcheck
+  miss: terraform-validate: got unknown/null tests=[]; want build_error/terraform
