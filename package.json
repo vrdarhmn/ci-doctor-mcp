@@ -1,0 +1,74 @@
+{
+  "name": "ci-doctor-mcp",
+  "version": "0.1.0",
+  "description": "An MCP server that tells you why a GitHub Actions build failed: the failing step, the error lines, the failing tests, and whether it looks flaky.",
+  "license": "MIT",
+  "author": "Warda Rehman",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vrdarhmn/ci-doctor-mcp.git"
+  },
+  "homepage": "https://github.com/vrdarhmn/ci-doctor-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/vrdarhmn/ci-doctor-mcp/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "bin": {
+    "ci-doctor-mcp": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "fixtures/demo",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "github-actions",
+    "ci",
+    "flaky-tests"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "pretest": "npm run build",
+    "test": "vitest run",
+    "pretest:coverage": "npm run build",
+    "test:coverage": "vitest run --coverage",
+    "eval": "node dist/eval/run.js",
+    "demo": "node dist/cli.js demo",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.5.0",
+    "jose": "6.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@modelcontextprotocol/client": "2.5.0",
+    "@types/node": "22.20.8",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2"
+  }
+}
