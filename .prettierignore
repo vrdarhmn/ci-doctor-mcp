@@ -1,0 +1,6 @@
+dist
+coverage
+node_modules
+fixtures
+evals
+package-lock.json
