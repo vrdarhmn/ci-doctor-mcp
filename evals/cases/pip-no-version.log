@@ -1,0 +1,27 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z Operating System
+2026-11-03T09:14:02.2650000Z   Ubuntu
+2026-11-03T09:14:02.3020000Z   24.04.1
+2026-11-03T09:14:02.3390000Z   LTS
+2026-11-03T09:14:02.3760000Z ##[endgroup]
+2026-11-03T09:14:02.4130000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.4500000Z with:
+2026-11-03T09:14:02.4870000Z   repository: acme/shop-api
+2026-11-03T09:14:02.5240000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.5610000Z ##[endgroup]
+2026-11-03T09:14:02.5980000Z ##[group]Run actions/setup-python@v5
+2026-11-03T09:14:02.6350000Z with:
+2026-11-03T09:14:02.6720000Z   python-version: 3.12
+2026-11-03T09:14:02.7090000Z Successfully set up CPython (3.12.7)
+2026-11-03T09:14:02.7460000Z ##[endgroup]
+2026-11-03T09:14:02.7830000Z ##[group]Run pip install -r requirements.txt
+2026-11-03T09:14:02.8200000Z pip install -r requirements.txt
+2026-11-03T09:14:02.8570000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.8940000Z ##[endgroup]
+2026-11-03T09:14:02.9310000Z Collecting fastapi==0.999.0 (from -r requirements.txt (line 1))
+2026-11-03T09:14:02.9680000Z ERROR: Could not find a version that satisfies the requirement fastapi==0.999.0 (from versions: 0.1.0, 0.115.4, 0.115.5)
+2026-11-03T09:14:03.0050000Z ERROR: No matching distribution found for fastapi==0.999.0
+2026-11-03T09:14:03.0420000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:03.0790000Z Post job cleanup.
+2026-11-03T09:14:03.1160000Z Cleaning up orphan processes

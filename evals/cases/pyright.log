@@ -1,0 +1,28 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z Operating System
+2026-11-03T09:14:02.2650000Z   Ubuntu
+2026-11-03T09:14:02.3020000Z   24.04.1
+2026-11-03T09:14:02.3390000Z   LTS
+2026-11-03T09:14:02.3760000Z ##[endgroup]
+2026-11-03T09:14:02.4130000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.4500000Z with:
+2026-11-03T09:14:02.4870000Z   repository: acme/shop-api
+2026-11-03T09:14:02.5240000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.5610000Z ##[endgroup]
+2026-11-03T09:14:02.5980000Z ##[group]Run actions/setup-python@v5
+2026-11-03T09:14:02.6350000Z with:
+2026-11-03T09:14:02.6720000Z   python-version: 3.12
+2026-11-03T09:14:02.7090000Z Successfully set up CPython (3.12.7)
+2026-11-03T09:14:02.7460000Z ##[endgroup]
+2026-11-03T09:14:02.7830000Z ##[group]Run pyright
+2026-11-03T09:14:02.8200000Z pyright
+2026-11-03T09:14:02.8570000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.8940000Z ##[endgroup]
+2026-11-03T09:14:02.9310000Z /home/runner/work/shop-api/shop-api/src/shop/cart.py
+2026-11-03T09:14:02.9680000Z   /home/runner/work/shop-api/shop-api/src/shop/cart.py:42:18 - error: Argument of type "str" cannot be assigned to parameter "qty" of type "int" in function "add"
+2026-11-03T09:14:03.0050000Z     "str" is not assignable to "int" (reportArgumentType)
+2026-11-03T09:14:03.0420000Z 1 error, 0 warnings, 0 informations 
+2026-11-03T09:14:03.0790000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:03.1160000Z Post job cleanup.
+2026-11-03T09:14:03.1530000Z Cleaning up orphan processes

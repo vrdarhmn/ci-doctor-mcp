@@ -1,0 +1,31 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run bundle exec rspec
+2026-11-03T09:14:02.4130000Z bundle exec rspec
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z ..F.....
+2026-11-03T09:14:02.5610000Z 
+2026-11-03T09:14:02.5980000Z Failures:
+2026-11-03T09:14:02.6350000Z 
+2026-11-03T09:14:02.6720000Z   1) Cart#total applies the discount
+2026-11-03T09:14:02.7090000Z      Failure/Error: expect(cart.total).to eq(2160)
+2026-11-03T09:14:02.7460000Z 
+2026-11-03T09:14:02.7830000Z        expected: 2160
+2026-11-03T09:14:02.8200000Z             got: 2400
+2026-11-03T09:14:02.8570000Z 
+2026-11-03T09:14:02.8940000Z      # ./spec/cart_spec.rb:18:in `block (3 levels) in <top (required)>'
+2026-11-03T09:14:02.9310000Z 
+2026-11-03T09:14:02.9680000Z Finished in 0.31 seconds (files took 0.9 seconds to load)
+2026-11-03T09:14:03.0050000Z 8 examples, 1 failure
+2026-11-03T09:14:03.0420000Z 
+2026-11-03T09:14:03.0790000Z Failed examples:
+2026-11-03T09:14:03.1160000Z 
+2026-11-03T09:14:03.1530000Z rspec ./spec/cart_spec.rb:18 # Cart#total applies the discount
+2026-11-03T09:14:03.1900000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:03.2270000Z Post job cleanup.
+2026-11-03T09:14:03.2640000Z Cleaning up orphan processes
