@@ -1,0 +1,81 @@
+{
+  "npm-err-legacy-format": {
+    "category": "dependency_install",
+    "tool": "npm",
+    "failingTests": [],
+    "mustContain": "npm ERR! code ERESOLVE"
+  },
+  "pnpm-outdated-lockfile": {
+    "category": "dependency_install",
+    "tool": "pnpm",
+    "failingTests": [],
+    "mustContain": "ERR_PNPM_OUTDATED_LOCKFILE"
+  },
+  "turbo-prefixed-tsc": {
+    "category": "type_error",
+    "tool": "tsc",
+    "failingTests": [],
+    "mustContain": "TS2322"
+  },
+  "go-vet": {
+    "category": "lint",
+    "tool": "go vet",
+    "failingTests": [],
+    "mustContain": "internal/orders/format.go:31:2"
+  },
+  "shellcheck": {
+    "category": "lint",
+    "tool": "shellcheck",
+    "failingTests": [],
+    "mustContain": "SC2086"
+  },
+  "pytest-error-in-fixture": {
+    "category": "test_failure",
+    "tool": "pytest",
+    "failingTests": [
+      "tests/test_db.py::test_migrate"
+    ],
+    "mustContain": "ERROR tests/test_db.py::test_migrate",
+    "possiblyFlaky": true
+  },
+  "jest-snapshot": {
+    "category": "test_failure",
+    "tool": "jest",
+    "failingTests": [
+      "Price › renders a discounted price"
+    ],
+    "mustContain": "Price › renders a discounted price"
+  },
+  "cargo-clippy-deny": {
+    "category": "lint",
+    "tool": "clippy",
+    "failingTests": [],
+    "mustContain": "src/cart.rs:44:9"
+  },
+  "docker-buildx-solve": {
+    "category": "dependency_install",
+    "tool": "npm",
+    "failingTests": [],
+    "mustContain": "npm error code E404"
+  },
+  "terraform-validate": {
+    "category": "build_error",
+    "tool": "terraform",
+    "failingTests": [],
+    "mustContain": "Error: Unsupported argument"
+  },
+  "oom-exit-143-runner": {
+    "category": "infrastructure",
+    "tool": null,
+    "failingTests": [],
+    "mustContain": "received a shutdown signal"
+  },
+  "rspec-pending-and-failure": {
+    "category": "test_failure",
+    "tool": "rspec",
+    "failingTests": [
+      "./spec/models/order_spec.rb:14"
+    ],
+    "mustContain": "expected: 2160"
+  }
+}

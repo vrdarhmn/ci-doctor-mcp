@@ -1,0 +1,21 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run terraform validate
+2026-11-03T09:14:02.4130000Z terraform validate
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z ╷
+2026-11-03T09:14:02.5610000Z │ Error: Unsupported argument
+2026-11-03T09:14:02.5980000Z │ 
+2026-11-03T09:14:02.6350000Z │   on main.tf line 14, in resource "aws_s3_bucket" "logs":
+2026-11-03T09:14:02.6720000Z │   14:   acl = "private"
+2026-11-03T09:14:02.7090000Z │ 
+2026-11-03T09:14:02.7460000Z │ An argument named "acl" is not expected here.
+2026-11-03T09:14:02.7830000Z ╵
+2026-11-03T09:14:02.8200000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:02.8570000Z Post job cleanup.
+2026-11-03T09:14:02.8940000Z Cleaning up orphan processes

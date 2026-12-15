@@ -1,0 +1,35 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z ##[endgroup]
+2026-11-03T09:14:02.2650000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.3020000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.3390000Z ##[endgroup]
+2026-11-03T09:14:02.3760000Z ##[group]Run bundle exec rspec
+2026-11-03T09:14:02.4130000Z bundle exec rspec
+2026-11-03T09:14:02.4500000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.4870000Z ##[endgroup]
+2026-11-03T09:14:02.5240000Z Randomized with seed 41235
+2026-11-03T09:14:02.5610000Z ..*..F....
+2026-11-03T09:14:02.5980000Z 
+2026-11-03T09:14:02.6350000Z Pending: (Failures listed here are expected and do not affect your suite's status)
+2026-11-03T09:14:02.6720000Z 
+2026-11-03T09:14:02.7090000Z   1) Cart supports gift cards
+2026-11-03T09:14:02.7460000Z      # Not yet implemented
+2026-11-03T09:14:02.7830000Z 
+2026-11-03T09:14:02.8200000Z Failures:
+2026-11-03T09:14:02.8570000Z 
+2026-11-03T09:14:02.8940000Z   1) Order#total applies the discount
+2026-11-03T09:14:02.9310000Z      Failure/Error: expect(order.total).to eq(2160)
+2026-11-03T09:14:02.9680000Z 
+2026-11-03T09:14:03.0050000Z        expected: 2160
+2026-11-03T09:14:03.0420000Z             got: 2400
+2026-11-03T09:14:03.0790000Z 
+2026-11-03T09:14:03.1160000Z Finished in 0.412 seconds (files took 1.1 seconds to load)
+2026-11-03T09:14:03.1530000Z 10 examples, 1 failure, 1 pending
+2026-11-03T09:14:03.1900000Z 
+2026-11-03T09:14:03.2270000Z Failed examples:
+2026-11-03T09:14:03.2640000Z 
+2026-11-03T09:14:03.3010000Z rspec ./spec/models/order_spec.rb:14 # Order#total applies the discount
+2026-11-03T09:14:03.3380000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:03.3750000Z Post job cleanup.
+2026-11-03T09:14:03.4120000Z Cleaning up orphan processes

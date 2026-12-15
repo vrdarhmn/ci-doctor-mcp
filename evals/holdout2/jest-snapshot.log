@@ -1,0 +1,41 @@
+2026-11-03T09:14:02.1540000Z ##[group]Set up job
+2026-11-03T09:14:02.1910000Z Current runner version: '2.321.0'
+2026-11-03T09:14:02.2280000Z Operating System
+2026-11-03T09:14:02.2650000Z   Ubuntu
+2026-11-03T09:14:02.3020000Z   24.04.1
+2026-11-03T09:14:02.3390000Z   LTS
+2026-11-03T09:14:02.3760000Z ##[endgroup]
+2026-11-03T09:14:02.4130000Z ##[group]Run actions/checkout@v4
+2026-11-03T09:14:02.4500000Z with:
+2026-11-03T09:14:02.4870000Z   repository: acme/shop-api
+2026-11-03T09:14:02.5240000Z Syncing repository: acme/shop-api
+2026-11-03T09:14:02.5610000Z ##[endgroup]
+2026-11-03T09:14:02.5980000Z ##[group]Run actions/setup-node@v4
+2026-11-03T09:14:02.6350000Z with:
+2026-11-03T09:14:02.6720000Z   node-version: 22
+2026-11-03T09:14:02.7090000Z Found in cache @ /opt/hostedtoolcache/node/22.11.0/x64
+2026-11-03T09:14:02.7460000Z ##[endgroup]
+2026-11-03T09:14:02.7830000Z ##[group]Run npx jest --ci
+2026-11-03T09:14:02.8200000Z npx jest --ci
+2026-11-03T09:14:02.8570000Z shell: /usr/bin/bash -e {0}
+2026-11-03T09:14:02.8940000Z ##[endgroup]
+2026-11-03T09:14:02.9310000Z FAIL src/components/Price.test.tsx
+2026-11-03T09:14:02.9680000Z   ● Price › renders a discounted price
+2026-11-03T09:14:03.0050000Z 
+2026-11-03T09:14:03.0420000Z     expect(received).toMatchSnapshot()
+2026-11-03T09:14:03.0790000Z 
+2026-11-03T09:14:03.1160000Z     Snapshot name: `Price renders a discounted price 1`
+2026-11-03T09:14:03.1530000Z 
+2026-11-03T09:14:03.1900000Z     - Snapshot  - 1
+2026-11-03T09:14:03.2270000Z     + Received  + 1
+2026-11-03T09:14:03.2640000Z 
+2026-11-03T09:14:03.3010000Z  › 1 snapshot failed.
+2026-11-03T09:14:03.3380000Z Snapshot Summary
+2026-11-03T09:14:03.3750000Z  › 1 snapshot failed from 1 test suite. Inspect your code changes or run `npm test -- -u` to update them.
+2026-11-03T09:14:03.4120000Z 
+2026-11-03T09:14:03.4490000Z Test Suites: 1 failed, 11 passed, 12 total
+2026-11-03T09:14:03.4860000Z Tests:       1 failed, 98 passed, 99 total
+2026-11-03T09:14:03.5230000Z Snapshots:   1 failed, 20 passed, 21 total
+2026-11-03T09:14:03.5600000Z ##[error]Process completed with exit code 1.
+2026-11-03T09:14:03.5970000Z Post job cleanup.
+2026-11-03T09:14:03.6340000Z Cleaning up orphan processes
