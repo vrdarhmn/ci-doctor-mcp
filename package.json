@@ -1,6 +1,6 @@
 {
   "name": "ci-doctor-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An MCP server that tells you why a GitHub Actions build failed: the failing step, the error lines, the failing tests, and whether it looks flaky.",
   "license": "MIT",
   "author": "Warda Rehman",
@@ -14,7 +14,7 @@
   },
   "type": "module",
   "engines": {
-    "node": ">=20.19"
+    "node": ">=22.12"
   },
   "bin": {
     "ci-doctor-mcp": "dist/cli.js"

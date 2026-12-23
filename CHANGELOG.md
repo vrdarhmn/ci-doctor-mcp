@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.1 (2026-12-24)
+
+Security
+
+- Redaction now also removes Stripe secret, restricted and webhook keys, Google API keys,
+  Hugging Face, PyPI, Docker Hub, Shopify and SendGrid tokens, and Slack and Discord webhook
+  URLs. Before this release a log line holding one of them reached the model unchanged.
+
+Changed
+
+- Node 22.12 or later is required. Node 20 reached end of life in April 2026, and the test
+  runner already needed 22.12.
+- CI tests Node 22, 24 and 26 with every action pinned to a commit, installs the packed tarball
+  to check what users get, and cancels superseded runs. Dependabot keeps actions and npm
+  packages current.
+
 ## 0.1.0 (2026-12-15)
 
 First release.

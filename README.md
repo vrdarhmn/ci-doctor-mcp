@@ -225,7 +225,7 @@ npm run typecheck
 npm run eval -- --set cases --gate 0.9
 ```
 
-Requires Node 20.19+ to run and Node 22.12+ to develop (the test runner needs it).
+Requires Node 22.12 or later. Node 20 reached end of life in April 2026; CI tests Node 22, 24 and 26.
 
 ## License
 
