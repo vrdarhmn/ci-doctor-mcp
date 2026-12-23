@@ -15,6 +15,9 @@ Changed
 - CI tests Node 22, 24 and 26 with every action pinned to a commit, installs the packed tarball
   to check what users get, and cancels superseded runs. Dependabot keeps actions and npm
   packages current.
+- `npm pack` and `npm publish` build `dist/` first (a `prepack` script). Before, packing a
+  fresh checkout produced a package with no `dist/` and no working `ci-doctor-mcp` command;
+  the new packed-package CI job caught it.
 
 ## 0.1.0 (2026-12-15)
 
