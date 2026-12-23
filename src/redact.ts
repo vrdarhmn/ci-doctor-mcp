@@ -17,6 +17,17 @@ const TOKEN_PATTERNS: RegExp[] = [
   /\bnpm_[A-Za-z0-9]{36}\b/g, // npm tokens
   /\bglpat-[A-Za-z0-9_-]{20,}/g, // GitLab tokens
   /\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}/g, // JWTs
+  /\b[rs]k_(?:live|test)_[A-Za-z0-9]{20,}/g, // Stripe secret and restricted keys
+  /\bwhsec_[A-Za-z0-9]{24,}/g, // Stripe webhook signing secrets
+  /\bAIza[0-9A-Za-z_-]{35}/g, // Google API keys
+  /\bhf_[A-Za-z0-9]{30,}\b/g, // Hugging Face tokens
+  /\bpypi-Ag[A-Za-z0-9_-]{50,}/g, // PyPI upload tokens
+  /\bdckr_pat_[A-Za-z0-9_-]{20,}/g, // Docker Hub personal access tokens
+  /\bshp(?:at|ca|pa|ss)_[a-fA-F0-9]{32}\b/g, // Shopify access tokens
+  /\bSG\.[A-Za-z0-9_-]{16,}\.[A-Za-z0-9_-]{16,}/g, // SendGrid keys
+  // Webhook URLs carry their secret in the path.
+  /\bhttps:\/\/hooks\.slack\.com\/(?:services|workflows|triggers)\/[A-Za-z0-9/_-]+/g,
+  /\bhttps:\/\/(?:canary\.|ptb\.)?discord(?:app)?\.com\/api\/webhooks\/\d+\/[A-Za-z0-9_-]+/g,
 ];
 
 // `Authorization: Bearer abc` and `Authorization: token abc`.
